@@ -43,7 +43,7 @@ class PRELUDE(nn.Module):
         return y_base, delta
 
     def aux_loss(self):
-        """One-step prediction loss of the innovations and retention-ratio constraint (Eq. 29)."""
+        """One-step prediction loss of the innovations and retention-ratio constraint (Eq. 28)."""
         return self.prewhiten.aux_loss + self.routing.aux_loss
 
     def base_parameters(self):

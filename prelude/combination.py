@@ -2,7 +2,7 @@ import torch
 
 
 class CombinationWeight:
-    """Target-wise combination weight solved in closed form on the validation set (Eq. 28):
+    """Target-wise combination weight solved in closed form on the validation set (Eq. 27):
     alpha_i = clip(sum <Y_i - Y^s_i, Delta_i> / sum ||Delta_i||^2, 0, 1)."""
 
     def __init__(self):

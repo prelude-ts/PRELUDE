@@ -4,7 +4,7 @@ import torch.nn as nn
 
 
 class TransferReadout(nn.Module):
-    """Rational transfer readout (Eq. 26) with time- and horizon-aware modulation (Eq. 27)."""
+    """Rational transfer readout (Eq. 25) with time- and horizon-aware modulation (Eq. 26)."""
 
     def __init__(self, n_vars, pred_len, cycle, n_cand=16, max_lag=72, window=24, gate_b0=0.0):
         super().__init__()

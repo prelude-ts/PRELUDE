@@ -6,7 +6,7 @@ import torch.nn.functional as F
 
 class SharedComponentPathway(nn.Module):
     """Shared-component pathway: periodic basis table, cross-sectional pooling with K common factors,
-    linear autoregressive bypass and seasonal term (Section VI-B)."""
+    linear autoregressive bypass and seasonal term (Section 6.2)."""
 
     def __init__(self, n_vars, seq_len, pred_len, cycle, d_model, dropout, n_factors=0, seasonal_lags=0, scale="raw",
                  n_heads=4, pool_drop=0.5):

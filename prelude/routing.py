@@ -6,7 +6,7 @@ PRIOR_SCALE = 20.0
 
 
 class SourceLagRouting(nn.Module):
-    """Spectral source retention (Eq. 24) and source-lag routing (Eq. 25) over the prior candidates."""
+    """Spectral source retention (Eq. 23) and source-lag routing (Eq. 24) over the prior candidates."""
 
     def __init__(self, n_vars, n_innov, n_cand=16, max_lag=72, window=24, n_spec=16, temp=0.5, ratio=0.25, ratio_w=0.1):
         super().__init__()
